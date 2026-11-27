@@ -215,7 +215,7 @@ Stripe： 下单 → 建 Checkout session（metadata 带 order_id）→ 跳转�
 
 | 项 | 值 |
 |---|---|
-| 主线版本 | v0.16.0 |
+| 主线版本 | v0.48.12 |
 | 线上地址 | <https://hongguoapi.com> |
 | 接口文档 | <https://hongguoapi.com/api/docs> |
 | 健康检查 | <https://hongguoapi.com/health> |
